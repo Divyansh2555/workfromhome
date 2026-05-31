@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982471195661",
+    "project_id": "wfff-14554",
+    "storage_bucket": "wfff-14554.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982471195661:android:e4a9f2389d8ed0f957a944",
+        "android_client_info": {
+          "package_name": "com.example.wfm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWveKrZoD-SDcbpBRc1XTAR7O_mP4MExQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
